@@ -78,4 +78,4 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[mixins]]
-config="tinkersaddition.mixins.json"
+config="${mod_id}.mixins.json"
